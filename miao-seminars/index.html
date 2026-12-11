@@ -154,54 +154,43 @@ Jakob Nordström: MIAO seminars</title>
 
   <li>
     <p>
-      Tuesday Nov 3 at 14:00
+      Thursday Dec 17 at 14:00
       at the Algorithms and Complexity Section at the University of Copenhagen, Vibenshuset, Lyngbyvej 2, 
       and on Zoom
       <br>
       <strong>
-	Separations in the random oracle model from proof complexity
+	Table constraints for integer programming
       </strong>
       <!--
 	  (<a href="https://youtu.be/VIDEO-LINK">video</a>)
 	-->
       <br>
-      (Noah Fleming, Lund University)
+      (Hendrik Bierlee, Uppsala University)
     </p>
 
     <p>
-      <em>TFNP</em>
-      is the total search problem analogue of
-      <em>NP</em>.
-      It contains a ton of important computational problems which do
-      not appear to admit search-to-decision reductions. These
-      problems come from a wide range areas such as game theory and
-      cryptography. The random oracle model augments the standard
-      <em>TFNP</em>
-      definitions to allow access to randomness. In this model, the
-      <em>TFNP</em> class
-      <em>PWPP</em> 
-      captures collision-resistant hash functions, while
-      <em>UEOPL</em> 
-      captures indistinguishibility obfuscation.
+      Global constraints are a central concept in Constraint
+      Programming (CP), which allows modellers to compactly express
+      complex relations, and allows solvers to efficiently handle
+      them. Table constraints have especially been well-studied as
+      they can express arbitrary finite relations, and are extensively
+      used in CP benchmarks. In this paper we study how to best deal
+      with table constraints when using Integer Linear Programming
+      (ILP) solvers. We study two paradigms: linear encodings, and a
+      lazy cut generation approach. For the encoding we propose a
+      novel Boolean decomposition, as well as an MDD-based flow
+      encoding. For the cut generation, in which lazy constraints are
+      generated on-demand during branch-and-cut search, we investigate
+      different ways of generating such integer and fractional cuts as
+      well as how to strengthen them through shrinking and cut
+      lifting. We experimentally compare the different approaches on
+      CP competition instances with a wide variety of table
+      constraints, showing clear benefits over the standard integer
+      encoding.      
     </p>
 
     <p>
-      Recently, it has been revealed that proof complexity—the study
-      of what is efficiently provable—is intimately connected to
-      <em>TFNP</em>.
-      In this talk we will show how these connections to proof
-      complexity can be extended to the black-box random oracle
-      model. Then, we will use these to obtain a number of surprising
-      black-box (oracle) separations and inclusions,
-      <em>UEOPL</em> = <em>FP</em> and
-      every other major class does not reduce to
-      <em>FP</em> in the random
-      oracle model.
-    </p>
-
-    <p>
-      This is joint work with Toniann Pitassi, Dmitry Sokolov, Oliver Korten, Artur Riazanov,
-      Tianqi Yang, Daniel Mitropolsky, and Ziyi Guan.
+      This is joint work with Wout Piessens, Tias Guns, and Peter Stuckey that appeared at CP '26.      
     </p>
     
   <li>
@@ -325,18 +314,112 @@ Jakob Nordström: MIAO seminars</title>
     <p>
       Joint work with Albert Atserias, Susanna F. de Rezende, and Erfan Khaniki.
     </p>
-    
-    
+        
 </ul>
 
 
 <h2>MIAO seminars autumn 2026</h2>
 
 
-
-
 <ul>
 
+  <li>
+    <p>
+      Thursday Nov 26 at 14:00
+      at the Algorithms and Complexity Section at the University of Copenhagen, Vibenshuset, Lyngbyvej 2
+      <br>
+      <strong>
+	Range avoidance problem over groups
+      </strong>
+      <br>
+      (Neha Kuntewar, IIT Madras)
+    </p>
+
+    <p>
+      The range avoidance problem is as follows: given a Boolean
+      circuit <em>C</em> that computes a function from <em>n</em> bits to <em>m</em> bits with <em>m</em> > <em>n</em>,
+      find a string that is outside the range of the
+      circuit. Deterministic polynomial time algorithms (even with
+      access to <em>NP</em> oracles) that solve this problem are known to imply
+      explicit constructions of various pseudorandom objects like hard
+      truth tables, linear codes, PRGs, etc. Deterministic polynomial
+      time algorithms for range avoidance when each output function
+      depends only on three input variables with <em>m = n + O(n^{2/3})</em>
+      already imply explicit construction of rigid matrices, which is
+      another long-standing open problem in the area.
+    </p>
+
+    <p>
+      We propose a new approach to solving the range avoidance problem
+      by studying an algebraic variant of the problem using groups. We
+      define a group circuit as a DAG where <em>n</em> inputs are elements from
+      a fixed group <em>G</em>, the intermediate gates are multiplication and
+      inverse gates, with <em>m</em> designated output gates. We define the
+      group avoidance problem as follows: for a fixed group <em>G</em>, given a
+      group circuit <em>C</em>, find a string which is outside the range of the
+      circuit. As a first result, we show a deterministic polynomial
+      time reduction from the range avoidance problem to the group
+      avoidance problem. As a result, deterministic polynomial time
+      algorithms for group avoidance, even for specific groups and
+      restricted circuits where each output element of the group
+      circuit depends only on four input variables, imply breakthrough
+      lower bounds. Restricting the underlying group <em>G</em>, we show
+      deterministic polynomial time algorithms for the group avoidance
+      problem for Abelian groups and imperfect groups.
+    </p>
+  
+  <li>
+    <p>
+      Tuesday Nov 3 at 14:00
+      at the Algorithms and Complexity Section at the University of Copenhagen, Vibenshuset, Lyngbyvej 2, 
+      and on Zoom
+      <br>
+      <strong>
+	Separations in the random oracle model from proof complexity
+      </strong>
+      <!--
+	  (<a href="https://youtu.be/VIDEO-LINK">video</a>)
+	-->
+      <br>
+      (Noah Fleming, Lund University)
+    </p>
+
+    <p>
+      <em>TFNP</em>
+      is the total search problem analogue of
+      <em>NP</em>.
+      It contains a ton of important computational problems which do
+      not appear to admit search-to-decision reductions. These
+      problems come from a wide range areas such as game theory and
+      cryptography. The random oracle model augments the standard
+      <em>TFNP</em>
+      definitions to allow access to randomness. In this model, the
+      <em>TFNP</em> class
+      <em>PWPP</em> 
+      captures collision-resistant hash functions, while
+      <em>UEOPL</em> 
+      captures indistinguishibility obfuscation.
+    </p>
+
+    <p>
+      Recently, it has been revealed that proof complexity—the study
+      of what is efficiently provable—is intimately connected to
+      <em>TFNP</em>.
+      In this talk we will show how these connections to proof
+      complexity can be extended to the black-box random oracle
+      model. Then, we will use these to obtain a number of surprising
+      black-box (oracle) separations and inclusions,
+      <em>UEOPL</em> = <em>FP</em> and
+      every other major class does not reduce to
+      <em>FP</em> in the random
+      oracle model.
+    </p>
+
+    <p>
+      This is joint work with Toniann Pitassi, Dmitry Sokolov, Oliver Korten, Artur Riazanov,
+      Tianqi Yang, Daniel Mitropolsky, and Ziyi Guan.
+    </p>
+  
   <li>
     <p>
       Tuesday Oct 13 at 14:00
@@ -4997,7 +5080,7 @@ performance of PB solvers.
   Published by:</strong> Jakob Nordström
 <a href="mailto:jn~at-sign~di~dot~ku~dot~dk">&lt;jn~at-sign~di~dot~ku~dot~dk&gt;</a>
 <br>
-Updated 2026-10-30
+Updated 2026-12-11
 </div>
 <!--/eri-no-index-->
 
